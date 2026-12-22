@@ -25,9 +25,20 @@
   02-官方字幕/       13 篇 ·  36 万字   B 站官方字幕（天纪各分 P）
   03-校正语料/      151 篇 ·  95 万字   B 站天纪-校正配图版 / 易经64卦 / 总集（带时间戳与配图栏）
   04-视频ASR/       156 篇 · 134 万字   视频自动语音转写（逐 P）
+原书PDF文字层/                    《天纪》三道的【原书排版】文本（2026-12-23 补齐）
+  ├─ 人间道-打印稿.txt   146 页 · 12.1 万字   倪海厦原著（含郭学廉序、徐光佑序、前言、逐卦解析）
+  ├─ 地脉道-打印稿.txt    65 页 ·  3.4 万字   倪海厦原著
+  └─ 天机道-OCR/           82 页 · OCR 补齐   原书为繁体竖版扫描图、无文字层，用 OCR 识别
 天纪总索引.csv      508 条元数据（标题 / 分组 / 类型 / 来源 / 字数）
 检索.py              本地全文检索脚本（纯标准库，无需联网）
 ```
+
+🔴 **原书 PDF 文字层说明**
+- 《人间道》《地脉道》的原书有文字层，直接提取；**这是倪海厦本人著作的完整正文**
+  （含两篇序言与前言），此前只有讲义/字幕/ASR 版本。
+- 《天机道》原书是**繁体竖版扫描件、无文字层**，这里用 OCR 补齐；
+  ⚠️ **OCR 可能有错字，只作检索线索，定字请查原书 PDF**。
+- 文字层保留**繁体原样**；线上检索库（<https://funni.fun/kb>）里已转成简体便于搜索。
 
 **来源与性质**
 
@@ -103,10 +114,18 @@ python3 检索.py --stats                 # 看库有多大
 
 ## 姊妹仓库
 
-- 古零 / 元吾氏 资料库 → <https://github.com/funni-fun165/funni-fun>
-- 先秦道家原典 + 道藏 → <https://github.com/funni-fun165/preqin-kb>
-- 紫微斗数开源排盘引擎 → <https://github.com/Renhuai123/ziwei-doushu>
-- 倪师紫微 · 三家 AI 学习笔记 → <https://github.com/Renhuai123/nishi-ziwei-biji>
+| 仓库 | 内容 |
+|---|---|
+| **[本仓库](https://github.com/funni-fun165/tianji-kb)** | **倪海厦《天纪》资料库**（你在这里） |
+| [funni-fun165/funni-fun](https://github.com/funni-fun165/funni-fun) | 古零 / 元吾氏 资料库 |
+| [funni-fun165/tcm-kb](https://github.com/funni-fun165/tcm-kb) | **倪海厦《人纪》中医资料库**（神农本草经/黄帝内经/针灸/伤寒论/金匮 + 结构化库） |
+| [funni-fun165/preqin-kb](https://github.com/funni-fun165/preqin-kb) | 先秦道家原典 + 道藏 |
+| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 紫微斗数开源排盘引擎 |
+| [Renhuai123/nishi-ziwei-biji](https://github.com/Renhuai123/nishi-ziwei-biji) | 倪师紫微 · 三家 AI 学习笔记 |
+
+**在线检索（不用 clone）**
+- 知识库首页：<https://funni.fun/kb/connect>
+- 《天纪》全文检索：<https://funni.fun/kb/search.html>（库选 **天纪 / NHX**）
 
 ---
 
