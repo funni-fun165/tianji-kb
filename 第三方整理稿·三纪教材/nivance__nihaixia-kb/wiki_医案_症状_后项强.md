@@ -1,0 +1,14 @@
+<!-- id: 40724 | repo: nivance/nihaixia-kb | path: wiki/医案/症状/后项强.md | source: GitHub nivance/nihaixia-kb · wiki/医案/症状/后项强.md | chars: 151 | typ: 第三方整理稿·知识库原始文档 -->
+<!-- 第三方整理稿，is_nihaixia=false，非倪海厦原创 -->
+## 描述
+
+后颈部强硬疼痛，活动不利。可能与太阳表证、津液不足或督脉受阻有关。
+
+## 鉴别
+
+- 与落枕鉴别：非睡眠姿势不当引起
+- 与颈椎病鉴别：需结合影像学检查
+
+## 出现案例
+
+- [[摘要/Bisienere Maribeth 20080916-摘要]] — 二诊：有后项强，月经来5天
